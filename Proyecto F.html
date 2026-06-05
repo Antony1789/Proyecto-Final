@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Sabor Criollo</title>
+  <!-- Vinculamos el CSS externo -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Encabezado -->
+<header>
+  <img src="img/images.png" alt="Logo Sabor Criollo" class="logo">
+  <h1>Sabor Criollo</h1>
+  <p>Menú Digital de Comida Salvadoreña</p>
+</header>
+
+<div class="banner">
+  <h2>🍽️ Promoción Especial</h2>
+  <p>¡Hoy 2 Pupusas + 1 Horchata por solo $2.50!</p>
+</div>
+
+  <!-- Navegación con radio buttons -->
+  <input type="radio" id="todos" name="categoria" checked>
+  <input type="radio" id="entradas" name="categoria">
+  <input type="radio" id="fuertes" name="categoria">
+  <input type="radio" id="bebidas" name="categoria">
+  <input type="radio" id="postres" name="categoria">
+
+ <nav class="menu-nav">
+  <ul>
+    <li><a href="#entradas">Entradas</a></li>
+    <li><a href="#fuertes">Fuertes</a></li>
+    <li><a href="#postres">Postres</a></li>
+    <li><a href="#bebidas">Bebidas</a></li>
+  </ul>
+</nav>
+
+  <!-- Contenido principal -->
+  <main>
+    <!-- Sección de platos -->
+    <section>
+      <article class="entrada">
+        <img src="img/pupusas.jfif" alt="Pupusas Revueltas">
+        <h3>Pupusas Revueltas</h3>
+        <p>De chicharrón, frijol y queso</p>
+        <p><strong>$1.00</strong></p>
+      </article>
+      <article class="entrada">
+        <img src="img/tamales.jfif" alt="Tamal de Elote">
+        <h3>Tamal de Elote</h3>
+        <p>Acompañado de crema</p>
+        <p><strong>$1.25</strong></p>
+      </article>
+      <article class="fuerte">
+        <img src="img/yuca.jfif" alt="Yuca Frita">
+        <h3>Yuca Frita</h3>
+        <p>Con pepescas o chicharrón</p>
+        <p><strong>$3.50</strong></p>
+      </article>
+      <article class="fuerte">
+        <img src="img/sopa.jfif" alt="Sopa de Res">
+        <h3>Sopa de Res</h3>
+        <p>Con verduras frescas y arroz</p>
+        <p><strong>$4.50</strong></p>
+      </article>
+      <article class="fuerte">
+        <img src="img/ceviche.jpg" alt="Ceviche Mixto">
+        <h3>Ceviche Mixto</h3>
+        <p>Camarón y pescado con aguacate</p>
+        <p><strong>$6.00</strong></p>
+      </article>
+      <article class="fuerte">
+        <img src="img/pollo.jfif" alt="Pollo Enc.">
+        <h3>Pollo Enc.</h3>
+        <p>Pollo dorado con cebolla</p>
+        <p><strong>$5.50</strong></p>
+      </article>
+      <article class="bebida">
+        <img src="img/horchata.jfif" alt="Horchata">
+        <h3>Horchata</h3>
+        <p>Bebida refrescante de morro</p>
+        <p><strong>$1.50</strong></p>
+      </article>
+      <article class="postre">
+        <img src="img/empanadas.jfif" alt="Empanadas de Plátano">
+        <h3>Empanadas de Plátano</h3>
+        <p>Rellenas de frijol dulce</p>
+        <p><strong>$2.00</strong></p>
+      </article>
+    </section>
+
+    <!-- Orden actual -->
+    <aside>
+      <h2>Orden Actual</h2>
+      <ul>
+        <li>2x Tamal de Elote — $2.50</li>
+        <li>2x Yuca Frita — $7.00</li>
+        <li>1x Ceviche Mixto — $6.00</li>
+        <li>1x Pollo Enc. — $5.50</li>
+        <li>1x Sopa de Res — $4.50</li>
+        <li>1x Pupusas Revueltas — $1.00</li>
+        <li>1x Horchata — $1.50</li>
+        <li>1x Empanadas de Plátano — $2.00</li>
+      </ul>
+      <p><strong>TOTAL — $30.50</strong></p>
+      <a href="#" class="btn-pagar">PAGAR AHORA</a>
+      <p>MESA #1</p>
+    </aside>
+  </main>
+
+<!-- Mapa de ubicación -->
+<section class="mapa">
+  <h2>📍 Encuéntranos en la BINAES</h2>
+  <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3876.495050348476!2d-89.18718!3d13.69294!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f6330d5f4f6f7a9%3A0x7b6f5b7c0f0e5d0!2sBiblioteca%20Nacional%20de%20El%20Salvador%20(BINAES)!5e0!3m2!1ses!2ssv!4v1717520000000!5m2!1ses!2ssv"
+    width="100%" height="500" style="border:0;" allowfullscreen="" loading="lazy">
+  </iframe>
+</section>
+
+<!-- Sección de contacto -->
+<section class="contacto">
+  <h2>📬 Contáctanos</h2>
+  <form>
+    <input type="text" placeholder="Tu nombre" required>
+    <input type="email" placeholder="Tu correo" required>
+    <textarea placeholder="Escribe tu mensaje aquí..." required></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+
+<!-- Redes sociales -->
+<section class="redes">
+  <h2>Síguenos en redes sociales</h2>
+  <div class="iconos">
+    <a href="#"><img src="img/f.png" alt="Facebook"></a>
+    <a href="#"><img src="img/descarga.jfif" alt="Instagram"></a>
+    <a href="#"><img src="img/tw.png" alt="Twitter"></a>
+    <a href="#"><img src="img/s.png" alt="TikTok"></a>
+    <a href="#"><img src="img/images.jfif" alt="YouTube"></a>
+  </div>
+</section>
+
+  <!-- Pie de página -->
+  <footer>
+    <p>&copy; 2026 Sabor Criollo</p>
+  </footer>
+
+</body>
+</html>

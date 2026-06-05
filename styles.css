@@ -1,0 +1,233 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+  color: #333;
+}
+
+/* Encabezado */
+header {
+  background: #2c3e50;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+.logo {
+  width: 80px;
+  height: auto;
+  display: block;
+  margin: 0 auto 10px auto;
+}
+
+/* Navegación principal */
+/* Navegación horizontal */
+nav.menu-nav {
+  background: #16a085;
+  padding: 12px;
+}
+
+nav.menu-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;              /* ítems en fila */
+  justify-content: center;    /* centrados */
+  gap: 25px;                  /* espacio entre ítems */
+}
+
+nav.menu-nav li {
+  display: inline;
+}
+
+nav.menu-nav a {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+nav.menu-nav a:hover {
+  background: #1abc9c;
+}
+
+
+/* Contenido principal */
+main {
+  display: flex;
+  padding: 20px;
+}
+section {
+  flex: 3;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+article {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+article:hover {
+  transform: scale(1.05);
+}
+article img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* Aside (orden actual) */
+aside {
+  flex: 1;
+  margin-left: 20px;
+  background: #ecf0f1;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #bdc3c7;
+}
+aside h2 {
+  margin-top: 0;
+}
+.btn-pagar {
+  display: block;
+  background: #16a085;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  margin-top: 15px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.btn-pagar:hover {
+  background: #1abc9c;
+}
+
+/* Banner promocional */
+.banner {
+  background: linear-gradient(90deg, #f39c12, #d35400);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 1.2em;
+  font-weight: bold;
+  border-bottom: 4px solid #c0392b;
+  animation: pulse 3s infinite;
+}
+@keyframes pulse {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Mapa */
+.mapa {
+  margin: 0;
+  text-align: center;
+}
+.mapa h2 {
+  margin: 20px 0;
+  color: #2c3e50;
+  font-size: 1.5em;
+}
+.mapa iframe {
+  width: 100%;
+  height: 500px;
+  border-radius: 0;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+/* Redes sociales */
+.redes {
+  text-align: center;
+  margin: 40px 0;
+}
+.redes h2 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+.iconos {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+.iconos img {
+  width: 40px;
+  height: 40px;
+  transition: transform 0.3s;
+}
+.iconos img:hover {
+  transform: scale(1.2);
+}
+
+/* Contacto */
+.contacto {
+  margin: 40px auto;
+  max-width: 600px;
+  text-align: center;
+}
+.contacto h2 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+.contacto form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.contacto input, .contacto textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1em;
+}
+.contacto button {
+  background: #16a085;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.contacto button:hover {
+  background: #1abc9c;
+}
+
+/* Footer */
+footer {
+  background: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  margin-top: 20px;
+}
+
+/* Sistema de pestañas con radio buttons */
+input[type="radio"] { display: none; }
+#todos:checked ~ main section article { display: block; }
+#entradas:checked ~ main section article:not(.entrada) { display: none; }
+#fuertes:checked ~ main section article:not(.fuerte) { display: none; }
+#bebidas:checked ~ main section article:not(.bebida) { display: none; }
+#postres:checked ~ main section article:not(.postre) { display: none; }
+
+/* Responsive */
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+  }
+  aside {
+    margin-left: 0;
+    margin-top: 20px;
+  }
+  section {
+    grid-template-columns: 1fr;
+  }
+}
